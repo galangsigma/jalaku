@@ -3,6 +3,7 @@ import 'package:google_fonts/google_fonts.dart';
 
 import 'consumer_product_detail_screen.dart';
 import 'consumer_orders_screen.dart';
+import 'consumer_profile_screen.dart';
 
 class ConsumerMarketplaceScreen extends StatefulWidget {
   const ConsumerMarketplaceScreen({super.key});
@@ -298,7 +299,12 @@ class _ConsumerMarketplaceScreenState
                     primaryColor: primaryColor,
                     onTap: () {
                       setState(() => _bottomIndex = 3);
-                      // TODO: nanti ke halaman profil
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => const ConsumerProfileScreen(),
+                        ),
+                      );
                     },
                   ),
                 ],

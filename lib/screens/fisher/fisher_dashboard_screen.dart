@@ -195,7 +195,7 @@ class _FisherDashboardScreenState extends State<FisherDashboardScreen> {
                 if (subtitle != null) ...[
                   const SizedBox(height: 2),
                   Text(
-                    subtitle!,
+                    subtitle,
                     textAlign: TextAlign.center,
                     style: textTheme.bodySmall?.copyWith(
                       color: kTextSecondary,

@@ -9,7 +9,6 @@ class ConsumerProfileScreen extends StatelessWidget {
     const Color primaryColor = Color(0xFF0077B6);
     const Color backgroundLight = Color(0xFFF7F5F2);
     const Color textLight = Color(0xFF333333);
-    const Color textDark = Color(0xFFEAEAEA);
 
     final textTheme = GoogleFonts.workSansTextTheme(
       Theme.of(context).textTheme,

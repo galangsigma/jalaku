@@ -5,7 +5,6 @@ import 'screens/auth/auth_screen.dart';
 import 'screens/fisher/fisher_dashboard_screen.dart';
 import 'screens/fisher/upload_catch_screen.dart';
 import 'screens/consumer/consumer_marketplace_screen.dart';
-import 'screens/consumer/consumer_product_detail_screen.dart';
 import 'screens/fisher/safety_alert_screen.dart';
 
 void main() {

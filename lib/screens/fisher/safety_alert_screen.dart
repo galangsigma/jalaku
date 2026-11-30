@@ -15,7 +15,6 @@ class _SafetyAlertScreenState extends State<SafetyAlertScreen> {
   Widget build(BuildContext context) {
     const Color primaryColor = Color(0xFF0DA6F2);
     const Color backgroundLight = Color(0xFFF5F7F8);
-    const Color backgroundDark = Color(0xFF101C22);
     const Color dangerColor = Color(0xFFE74C3C);
 
     final textTheme = GoogleFonts.workSansTextTheme(
